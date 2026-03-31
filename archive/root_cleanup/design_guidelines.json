@@ -1,0 +1,112 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_earthy",
+  "domain": "Pet Adoption & Veterinary Care System",
+  "colors": {
+    "background": "#F9F8F6",
+    "foreground": "#2B2D42",
+    "surface": "#FFFFFF",
+    "surface_hover": "#F4F1DE",
+    "primary": "#E07A5F",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#81B29A",
+    "secondary_foreground": "#FFFFFF",
+    "muted": "#EAE8E3",
+    "muted_foreground": "#7A7D8C",
+    "border": "#EAE8E3",
+    "accent": "#F2CC8F",
+    "ring": "#E07A5F"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Outfit, sans-serif",
+      "body": "Figtree, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-bold",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-semibold",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-[#2B2D42]/80",
+      "small": "text-sm text-[#7A7D8C]",
+      "label": "text-xs font-bold uppercase tracking-[0.2em] text-[#E07A5F]"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 sm:px-8 md:px-12",
+    "section_gap": "py-24 sm:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-8",
+    "grid_dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "border_radius": "rounded-2xl"
+  },
+  "surface_styles": {
+    "card": "bg-white border border-[#EAE8E3] rounded-2xl shadow-[0_4px_24px_rgba(43,45,66,0.04)] overflow-hidden",
+    "card_hover": "hover:shadow-[0_8px_32px_rgba(43,45,66,0.08)] hover:-translate-y-1 transition-all duration-300",
+    "glass_header": "bg-[#F9F8F6]/80 backdrop-blur-xl border-b border-[#2B2D42]/5 supports-[backdrop-filter]:bg-[#F9F8F6]/60",
+    "input": "bg-white border border-[#EAE8E3] rounded-xl focus:ring-2 focus:ring-[#E07A5F]/20 focus:border-[#E07A5F] transition-all duration-200"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#E07A5F] text-white hover:bg-[#D56A4F] rounded-xl font-medium px-6 py-3 transition-colors",
+      "secondary": "bg-[#81B29A] text-white hover:bg-[#72A38B] rounded-xl font-medium px-6 py-3 transition-colors",
+      "outline": "border border-[#EAE8E3] text-[#2B2D42] hover:bg-[#F4F1DE] rounded-xl font-medium px-6 py-3 transition-colors",
+      "ghost": "text-[#2B2D42] hover:bg-[#F4F1DE] rounded-xl font-medium px-4 py-2 transition-colors"
+    },
+    "badges": "bg-[#F4F1DE] text-[#2B2D42] px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider"
+  },
+  "media": {
+    "image_urls": {
+      "hero_marketing": {
+        "url": "https://images.pexels.com/photos/7516843/pexels-photo-7516843.jpeg",
+        "description": "Woman joyfully hugs her golden retriever",
+        "category": "hero"
+      },
+      "pet_dog_1": {
+        "url": "https://images.unsplash.com/photo-1768605760786-7b562709af76",
+        "description": "Scruffy dog sits happily in a sunny garden",
+        "category": "pet_profile"
+      },
+      "pet_dog_2": {
+        "url": "https://images.unsplash.com/photo-1754567837671-a832f7926d32",
+        "description": "Smiling dog with lolling tongue",
+        "category": "pet_profile"
+      },
+      "pet_cat_1": {
+        "url": "https://images.unsplash.com/photo-1558674378-e4334d4fecc2",
+        "description": "Short-furred white kitten lying on bed",
+        "category": "pet_profile"
+      },
+      "pet_cat_2": {
+        "url": "https://images.pexels.com/photos/3172614/pexels-photo-3172614.jpeg",
+        "description": "Peaceful tabby cat sleeping outdoors",
+        "category": "pet_profile"
+      },
+      "veterinarian_1": {
+        "url": "https://images.pexels.com/photos/6235124/pexels-photo-6235124.jpeg",
+        "description": "Veterinarian consulting with dog owner in clinic",
+        "category": "vet_profile"
+      },
+      "veterinarian_2": {
+        "url": "https://images.pexels.com/photos/6234612/pexels-photo-6234612.jpeg",
+        "description": "Veterinarians smile examining a Pomeranian",
+        "category": "vet_profile"
+      },
+      "abstract_background": {
+        "url": "https://images.unsplash.com/photo-1770520215749-f9f7a1f69d99",
+        "description": "Abstract pink and white wavy pattern",
+        "category": "background"
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use Outfit for all headings and Figtree for body text. Install these via Google Fonts if not present.",
+    "Implement a clean, soft UI with generous spacing. Apply rounded-2xl to cards and images to evoke friendliness.",
+    "For the marketing/landing page, use the Bento grid layout with asymmetrical overlapping images.",
+    "For the dashboards (Admin, Shelter, Veterinarian, Adopter), use the Control Room Grid pattern with dense but clean data presentation.",
+    "Never use pure black; use #2B2D42 (Deep Charcoal) for primary text.",
+    "Primary CTAs should use the Terracotta (#E07A5F) color. Use Soft Sage (#81B29A) for secondary actions like Medical Records or Approvals.",
+    "Ensure all interactive elements have data-testid attributes for testing.",
+    "Use lucide-react for icons, sizing them appropriately (usually w-5 h-5 or w-6 h-6)."
+  ]
+}
